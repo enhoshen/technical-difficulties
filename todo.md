@@ -640,3 +640,19 @@ void Func(int arr[]) {
 // sizeof(arr) in Func is not 6
 Func(arr)
 ```
+
+- `static constexpr std::string_view`
+- constexpr function
+
+```cpp
+// implicitly inline, function body is copied to calling code
+constexpr int sqr (int x) {
+  return x*x;
+}
+int main(){
+  // evaluated at compile time
+  constexpr int compile_time_var = sqr(10);
+  // runtime var can still use constexpr function
+  int runtime_var = sqr(12);
+}
+```

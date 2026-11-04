@@ -26,6 +26,12 @@
 
 - enum class: scoped enum, namespace-ed enum
 - designated initializer: valid for struct, invalid for array c++20 onward
+- concurrency
+  - `std::mutext`
+    - `std::lock_guard`
+    - `std::unique_lock`
+  - `std::atomic`
+  - `std::condition_variable`
 
 ## software engineering
 
@@ -47,6 +53,9 @@
 - ui
   - c++
     - imgui
+  - python
+    - [gradio](https://gradio.app/)
+- git-lfs: large file git versioning
 
 ### Concept
 
