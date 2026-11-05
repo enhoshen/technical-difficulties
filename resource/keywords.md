@@ -32,6 +32,7 @@
     - `std::unique_lock`
   - `std::atomic`
   - `std::condition_variable`
+- [cdecl](https://cdecl.org/?q=float+%28*+input%29%5B2%5D)
 
 ## software engineering
 
