@@ -259,23 +259,6 @@ Ethernet adapter 乙太網路 3:
   - str.slice
   - concat_arr
 
-* bash redirection
-
-  In bash manual:
-
-  > 3.6.8 Duplicating File Descriptors
-  >
-  > `[n]>&word`
-  >
-  > is used similarly to duplicate output file descriptors
-
-  ```shell
-  # ffmpeg along returns 2, and output to stderr
-  # redirrecting err to stdout we can then grep the output
-  # "lib" are highlighted by grep
-  ffmpeg 2>&1 | grep lib
-  ```
-
 * vim diffopt: word level diff highlighting
 
 * man ffmpeg-codecs
